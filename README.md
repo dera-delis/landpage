@@ -14,8 +14,8 @@ Built as a high-end e-commerce style demo with Tailwind CSS, smooth UI interacti
 
 ## 🔗 Live Demo
 
-👉 https://your-live-demo-link.com  
-👉 https://your-portfolio-link.com
+👉 [https://your-live-demo-link.com ](https://landpage-sooty.vercel.app/) 
+👉 [https://your-portfolio-link.com](https://deradelis.dev/)
 
 
 
