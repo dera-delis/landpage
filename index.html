@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GlowCart™ – Portable LED Facial Skincare Device</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="GlowCart™ is a portable LED facial skincare device that clears blemishes, boosts collagen, and gives you a spa-grade glow in minutes a day."
+  />
+  <meta property="og:title" content="GlowCart™ – Portable LED Facial Skincare Device" />
+  <meta property="og:description" content="Clearer, glowing skin in just 10 minutes a day." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://res.cloudinary.com/dfgukqpsa/image/upload/v1772108662/ChatGPT_Image_Feb_26_2026_06_24_05_AM_jnb5ha.png" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['system-ui', 'ui-sans-serif', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            glow: {
+              50: '#fdf7ff',
+              100: '#f8ecff',
+              200: '#f1d7ff',
+              300: '#e4b6ff',
+              400: '#d18bff',
+              500: '#b154f5',
+              600: '#9231d3',
+              700: '#741baf',
+              800: '#5f178f',
+              900: '#4e1573',
+            },
+          },
+          boxShadow: {
+            glow: '0 18px 45px rgba(177, 84, 245, 0.35)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    :focus-visible { outline: none; }
+
+    dialog::backdrop {
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(6px);
+    }
+
+    /* Smooth accordion transitions */
+    .accordion-content {
+      transition: max-height 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-50 font-sans antialiased">
+  <!-- Page wrapper -->
+  <div class="min-h-screen bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 border-b border-white/5 bg-slate-950/80 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="h-9 w-9 rounded-2xl bg-gradient-to-tr from-glow-500 via-fuchsia-500 to-sky-400 flex items-center justify-center shadow-glow">
+            <span class="text-xs font-semibold tracking-wide">GC</span>
+          </div>
+          <div>
+            <p class="text-sm font-semibold tracking-tight">GlowCart™</p>
+            <p class="text-[11px] text-slate-400">LED Facial Glow Device</p>
+          </div>
+        </div>
+        <div class="hidden sm:flex items-center gap-6 text-xs text-slate-300">
+          <a href="#benefits" class="hover:text-white transition-colors">Benefits</a>
+          <a href="#how-it-works" class="hover:text-white transition-colors">How it works</a>
+          <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+          <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+        </div>
+        <a
+          href="#checkout"
+          class="inline-flex items-center justify-center rounded-full border border-glow-400/60 bg-gradient-to-r from-glow-500 via-fuchsia-500 to-sky-400 px-4 py-1.5 text-xs font-semibold text-slate-950 shadow-glow hover:brightness-110 active:scale-95 transition"
+        >
+          Buy Now
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 opacity-40 mix-blend-screen">
+          <div class="absolute -left-32 top-16 h-72 w-72 rounded-full bg-glow-500 blur-3xl"></div>
+          <div class="absolute right-0 top-40 h-64 w-64 rounded-full bg-sky-500 blur-3xl"></div>
+        </div>
+
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-16 lg:py-20 grid lg:grid-cols-2 gap-10 items-center relative">
+          <!-- Copy -->
+          <div class="space-y-6">
+            <span class="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3 py-1 text-[11px] font-semibold text-emerald-200 shadow-sm">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Limited-time launch: save 35% + free shipping
+            </span>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight leading-tight">
+              Clearer, glowing skin
+              <span class="bg-gradient-to-r from-glow-300 via-fuchsia-300 to-sky-300 bg-clip-text text-transparent">
+                in just 10 minutes a day.
+              </span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-300 max-w-xl">
+              GlowCart™ is a portable LED facial device that calms breakouts, fades post-acne marks, and boosts collagen so your
+              skin looks smoother, brighter, and makeup-optional—without monthly spa visits.
+            </p>
+
+            <ul class="space-y-1.5 text-[11px] sm:text-xs text-slate-200 max-w-md">
+              <li class="flex gap-2">
+                <span class="mt-0.5 text-emerald-300">✓</span>
+                <span>Clinically-inspired blue &amp; red LED modes for blemishes and fine lines</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="mt-0.5 text-emerald-300">✓</span>
+                <span>Visible results in as little as 2–3 weeks of consistent use</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="mt-0.5 text-emerald-300">✓</span>
+                <span>30-day money-back guarantee + 2-year warranty</span>
+              </li>
+            </ul>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1.5">
+              <a
+                href="#checkout"
+                class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-glow-500 via-fuchsia-500 to-sky-400 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-glow hover:brightness-110 active:scale-95 transition"
+              >
+                Get my GlowCart™
+                <span class="ml-2 text-[11px] font-semibold uppercase tracking-wide">
+                  Save 35% today
+                </span>
+              </a>
+              <a
+                href="#how-it-works"
+                class="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-6 py-2.5 text-sm font-medium text-slate-100 hover:bg-white/10 active:scale-95 transition"
+              >
+                See how it works
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-[11px] text-slate-400 pt-1">
+              <div class="flex items-center gap-1.5">
+                <span class="text-amber-300">★★★★★</span>
+                <span>4.9/5 rating from 2,300+ glow-seekers</span>
+              </div>
+              <div class="hidden sm:block h-1 w-1 rounded-full bg-slate-600"></div>
+              <span class="sm:inline-block">
+                Free shipping &bull; 30-day glow guarantee
+              </span>
+            </div>
+          </div>
+
+          <!-- Product Image / Card -->
+          <div class="relative">
+            <div class="relative mx-auto max-w-sm rounded-3xl bg-gradient-to-b from-white/10 to-white/5 p-3 sm:p-4 shadow-2xl shadow-black/40 border border-white/10 backdrop-blur">
+              <div class="overflow-hidden rounded-2xl bg-slate-900 border border-white/10 relative">
+                <img
+                  src="https://res.cloudinary.com/dfgukqpsa/image/upload/v1772108662/ChatGPT_Image_Feb_26_2026_06_24_05_AM_jnb5ha.png"
+                  alt="Woman using a portable LED facial mask device at home"
+                  class="h-64 w-full object-cover sm:h-80"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/10 to-transparent"></div>
+
+                <div class="absolute left-3 right-3 bottom-3 space-y-2">
+                  <p class="text-xs uppercase tracking-[0.2em] text-slate-300">GlowCart™ LED Facial Device</p>
+                  <p class="text-sm font-semibold text-white">Bright, clear, camera-ready skin—anytime.</p>
+                  <div class="flex items-center justify-between text-[11px] text-slate-300">
+                    <span>Blue & red light therapy</span>
+                    <span>10-min auto timer</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-3 flex items-center justify-between text-[11px]">
+                <div class="flex items-center gap-1.5 text-slate-300">
+                  <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                  <span>Dermatologist-inspired light technology</span>
+                </div>
+                <span class="rounded-full bg-emerald-400/10 px-2 py-0.5 text-emerald-300 border border-emerald-400/30">
+                  2-year warranty
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section -->
+      <section id="benefits" class="py-10 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">Why skin-obsessed customers love GlowCart™</h2>
+              <p class="mt-2 text-sm text-slate-300 max-w-xl">
+                Clinically-backed LED wavelengths designed to calm breakouts, soften fine lines, and restore your natural glow.
+              </p>
+            </div>
+            <p class="text-xs text-slate-400 max-w-xs">
+              Use just 10 minutes a day on clean skin—no downtime, no irritation, just a visible boost to your skin’s clarity and radiance.
+            </p>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <!-- Card 1 -->
+            <div class="group rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-3 hover:bg-white/10 hover:border-glow-400/50 transition">
+              <div class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-glow-500/15 text-glow-200">
+                <!-- Icon: sparkles -->
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M10 2.5 8.4 6.8 4 8.4l4.4 1.6L10 14.5l1.6-4.5L16 8.4 11.6 6.8 10 2.5Zm5 4.5.7-1.7 1.8-.7-1.8-.6-.7-1.8-.6 1.8-1.8.6 1.8.7.6 1.7Zm-11 6L4 11.3l-1.8-.7 1.8-.6.7-1.8.6 1.8 1.8.6-1.8.7-.6 1.7Z" />
+                </svg>
+              </div>
+              <h3 class="text-sm font-semibold">Visible glow in weeks</h3>
+              <p class="text-xs text-slate-300">
+                Targeted red LED supports collagen production so skin looks smoother, plumper, and more even over time.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="group rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-3 hover:bg-white/10 hover:border-glow-400/50 transition">
+              <div class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-200">
+                <!-- Icon: shield -->
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M10 2 4 4v5c0 4 2.7 7 6 9 3.3-2 6-5 6-9V4l-6-2Z" />
+                </svg>
+              </div>
+              <h3 class="text-sm font-semibold">Calms blemish-prone skin</h3>
+              <p class="text-xs text-slate-300">
+                Blue LED helps reduce the appearance of active breakouts while being gentle enough for sensitive skin types.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-3 hover:bg-white/10 hover:border-glow-400/50 transition">
+              <div class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sky-500/15 text-sky-200">
+                <!-- Icon: clock -->
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M10 2a8 8 0 1 0 .001 16.001A8 8 0 0 0 10 2Zm.5 4h-1v5l4 2.4.5-.84-3.5-2.06V6Z" />
+                </svg>
+              </div>
+              <h3 class="text-sm font-semibold">10-minute ritual</h3>
+              <p class="text-xs text-slate-300">
+                A built-in safety timer and cordless design make it effortless to fit into your nightly skincare routine.
+              </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="group rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-3 hover:bg-white/10 hover:border-glow-400/50 transition">
+              <div class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-amber-500/15 text-amber-200">
+                <!-- Icon: home -->
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="m10 3-7 6h2v6h4v-4h2v4h4v-6h2l-7-6Z" />
+                </svg>
+              </div>
+              <h3 class="text-sm font-semibold">Spa results, at home</h3>
+              <p class="text-xs text-slate-300">
+                Pay once for unlimited treatments—no monthly facials, no booking, no traffic, just pro-level care on your terms.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Proof / Before-After Section -->
+      <section class="py-10 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 grid lg:grid-cols-[1.05fr_1fr] gap-10 items-center">
+          <!-- Image / Before-After -->
+          <div class="relative">
+            <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+              <div class="grid grid-cols-2">
+                <div class="relative">
+                  <img
+                    src="https://res.cloudinary.com/dfgukqpsa/image/upload/v1772112053/ChatGPT_Image_Feb_26_2026_07_09_17_AM_claarh.png"
+                    alt="Before GlowCart, skin with visible redness and texture"
+                    class="h-64 sm:h-80 w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-transparent"></div>
+                  <span class="absolute left-3 top-3 rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-medium text-slate-100 border border-white/10">
+                    Before
+                  </span>
+                </div>
+                <div class="relative">
+                  <img
+                    src="https://res.cloudinary.com/dfgukqpsa/image/upload/v1772112052/After_8_weeks_of_skincare_progress_efccsm.png"
+                    alt="After GlowCart, smooth clear glowing skin"
+                    class="h-64 sm:h-80 w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-slate-950/5 to-transparent"></div>
+                  <span class="absolute right-3 top-3 rounded-full bg-emerald-500 px-3 py-1 text-[11px] font-semibold text-slate-950 shadow-md">
+                    After 8 weeks
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -bottom-4 left-4 rounded-2xl bg-slate-950/90 border border-white/10 px-4 py-3 text-[11px] text-slate-200 shadow-xl backdrop-blur">
+              <p class="font-semibold">94% saw a more even skin tone</p>
+              <p class="text-slate-400 mt-0.5">In a user trial of 50 people using GlowCart for 8 weeks.</p>
+            </div>
+          </div>
+
+          <!-- Testimonials -->
+          <div class="space-y-6">
+            <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">
+              Real people. Real glow.
+            </h2>
+            <p class="text-sm text-slate-300">
+              Customers use GlowCart™ to reduce the look of breakouts, soften texture, and show up to Zoom calls and date nights
+              with skin that actually looks lit from within.
+            </p>
+
+            <div class="space-y-4">
+              <!-- Testimonial 1 -->
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <div>
+                    <p class="text-sm font-semibold">Emily R.</p>
+                    <p class="text-[11px] text-slate-400">Verified GlowCart™ customer</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-amber-300 text-xs">
+                    <span>★★★★★</span>
+                    <span class="text-[11px] text-slate-300">“Game changer”</span>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-200">
+                  “My hormonal breakouts around my chin are so much calmer and the redness is way down. I literally get
+                  compliments on my skin on work calls now—this has never happened before.”
+                </p>
+              </div>
+
+              <!-- Testimonial 2 -->
+              <div class="rounded-2xl border border-white/10 bg-slate-900/80 p-4">
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <div>
+                    <p class="text-sm font-semibold">Jasmin K.</p>
+                    <p class="text-[11px] text-slate-400">Busy founder &amp; mom</p>
+                  </div>
+                  <span class="rounded-full bg-emerald-400/15 border border-emerald-400/40 px-2 py-0.5 text-[10px] text-emerald-200">
+                    3 months of use
+                  </span>
+                </div>
+                <p class="text-xs text-slate-200">
+                  “I don’t have time for monthly facials. This fits into my Netflix time and keeps my skin clear enough that I
+                  feel fine without foundation most days.”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="how-it-works" class="py-10 sm:py-14 lg:py-16 border-y border-white/5 bg-slate-950/60">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">How GlowCart™ fits into your routine</h2>
+              <p class="mt-2 text-sm text-slate-300 max-w-xl">
+                No complicated steps or 14-step routines—just cleanse, glow, and go.
+              </p>
+            </div>
+            <a
+              href="#checkout"
+              class="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-medium text-slate-100 hover:bg-white/10 active:scale-95 transition"
+            >
+              Start your 30-day glow trial
+            </a>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-3">
+            <!-- Step 1 -->
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-2">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-[11px] text-slate-200 mb-1">
+                1
+              </span>
+              <h3 class="text-sm font-semibold">Prep your skin</h3>
+              <p class="text-xs text-slate-300">
+                Start with a gentle cleanse and pat dry. Apply a simple hydrating serum if you like—skip active acids on LED nights.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-2">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-[11px] text-slate-200 mb-1">
+                2
+              </span>
+              <h3 class="text-sm font-semibold">Turn on & relax</h3>
+              <p class="text-xs text-slate-300">
+                Choose your mode, place GlowCart™ over your face, and let the calibrated LED do its work. The device turns off
+                automatically after 10 minutes.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col gap-2">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-[11px] text-slate-200 mb-1">
+                3
+              </span>
+              <h3 class="text-sm font-semibold">Seal in the glow</h3>
+              <p class="text-xs text-slate-300">
+                Finish with moisturizer or facial oil. Use 3–5x per week for best results, and track your progress with selfies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="py-10 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="text-center max-w-2xl mx-auto mb-9">
+            <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">Own your glow for less than two facials</h2>
+            <p class="mt-2 text-sm text-slate-300">
+              Stop renting results at the spa. Make pro-grade LED part of your nightly routine and watch your skin get clearer,
+              calmer, and more camera-ready over time.
+            </p>
+          </div>
+
+          <div class="max-w-4xl mx-auto grid lg:grid-cols-[1.2fr_0.9fr] gap-6 items-center">
+            <!-- Main Offer Card -->
+            <div class="relative rounded-3xl border border-glow-400/50 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-5 sm:p-6 shadow-glow">
+              <div class="absolute -top-3 left-5 rounded-full bg-emerald-400 text-slate-950 text-[11px] font-semibold px-3 py-1 shadow-md">
+                Best for first-time buyers
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mt-3 mb-4">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">GlowCart™ LED Device</p>
+                  <h3 class="mt-1 text-lg font-semibold">Complete Glow Starter Bundle</h3>
+                </div>
+                <div class="text-right">
+                  <p class="text-[11px] text-slate-400 line-through">$259</p>
+                  <p class="text-2xl font-semibold text-white">$169</p>
+                  <p class="text-[11px] text-emerald-300">Today only: save $90 + free shipping</p>
+                </div>
+              </div>
+
+              <ul class="space-y-2 text-xs text-slate-200 mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 text-emerald-300">✓</span>
+                  <span>GlowCart™ portable LED facial device with targeted blue &amp; red LED modes</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 text-emerald-300">✓</span>
+                  <span>USB-C charging cable + protective travel sleeve for glowing skin on the go</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 text-emerald-300">✓</span>
+                  <span>Access to a dermatologist-approved 8-week glow protocol so you know exactly what to do</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 text-emerald-300">✓</span>
+                  <span>Free shipping, 30-day money-back guarantee, and 2-year warranty included</span>
+                </li>
+              </ul>
+
+              <div class="flex flex-col sm:flex-row gap-3 items-center">
+                <a
+                  href="#checkout"
+                  class="w-full sm:flex-1 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-glow-500 via-fuchsia-500 to-sky-400 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-glow hover:brightness-110 active:scale-95 transition"
+                >
+                  Add GlowCart™ to cart – $169
+                </a>
+                <div class="flex flex-col gap-0.5 text-[11px] text-slate-300">
+                  <p>Order in the next few hours to ship within 24h from our local warehouse.</p>
+                  <p class="text-slate-400">Secure checkout • No subscription required</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Guarantee / Safety -->
+            <div class="space-y-4">
+              <div class="rounded-2xl border border-white/10 bg-slate-950/80 p-4">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-300">
+                    <!-- shield -->
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor">
+                      <path d="M10 2 4 4v5c0 4 2.7 7 6 9 3.3-2 6-5 6-9V4l-6-2Z" />
+                    </svg>
+                  </span>
+                  <p class="text-sm font-semibold">30-day glow guarantee</p>
+                </div>
+                <p class="text-xs text-slate-300">
+                  Try GlowCart™ for a full month. If you’re not convinced your skin looks more even, calm, and glowy, send it
+                  back—no questions asked and no hidden restocking fees.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-sky-500/15 text-sky-300">
+                    <!-- lock -->
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor">
+                      <path d="M10 2a3 3 0 0 0-3 3v2H5v9h10v-9h-2V5a3 3 0 0 0-3-3Zm-1 5V5a1 1 0 0 1 2 0v2h-2Z" />
+                    </svg>
+                  </span>
+                  <p class="text-sm font-semibold">Safe, gentle, and approved</p>
+                </div>
+                <p class="text-xs text-slate-300">
+                  GlowCart™ uses non-invasive light only—no UV, heat, or needles. Designed for at-home use with built-in safety
+                  timer and eye comfort filter.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checkout anchor (CTAs open a modal, but this keeps hash links valid) -->
+      <div id="checkout" class="sr-only" aria-hidden="true"></div>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="py-10 sm:py-14 lg:py-16 border-t border-white/5 bg-slate-950/70">
+        <div class="mx-auto max-w-4xl px-4 sm:px-6">
+          <div class="text-center mb-8">
+            <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">Questions, answered</h2>
+            <p class="mt-2 text-sm text-slate-300">
+              Everything you need to know before bringing GlowCart™ into your routine.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <!-- FAQ Item -->
+            <div class="border border-white/10 rounded-2xl bg-white/5 overflow-hidden">
+              <button
+                type="button"
+                class="w-full flex items-center justify-between gap-3 px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-glow-400/60"
+                onclick="toggleAccordion(this)"
+                aria-expanded="false"
+                aria-controls="faq-a1"
+              >
+                <span class="text-sm font-medium text-slate-50">Is GlowCart™ safe for daily use?</span>
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs text-slate-200">
+                  +
+                </span>
+              </button>
+              <div id="faq-a1" class="accordion-content max-h-0 opacity-0 transform -translate-y-1 px-4 pb-3 text-xs text-slate-300" role="region" aria-hidden="true">
+                Yes. GlowCart™ uses non-UV, non-thermal LED light similar to what’s used in professional clinics, but at a
+                comfortable at-home intensity. Most customers see great results using it 3–5 times per week, but you can use it
+                daily if your skin tolerates it well.
+              </div>
+            </div>
+
+            <div class="border border-white/10 rounded-2xl bg-white/5 overflow-hidden">
+              <button
+                type="button"
+                class="w-full flex items-center justify-between gap-3 px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-glow-400/60"
+                onclick="toggleAccordion(this)"
+                aria-expanded="false"
+                aria-controls="faq-a2"
+              >
+                <span class="text-sm font-medium text-slate-50">How soon will I see results?</span>
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs text-slate-200">
+                  +
+                </span>
+              </button>
+              <div id="faq-a2" class="accordion-content max-h-0 opacity-0 transform -translate-y-1 px-4 pb-3 text-xs text-slate-300" role="region" aria-hidden="true">
+                Many customers notice a calmer, more even look within the first 2–3 weeks of consistent use. More dramatic
+                improvements in texture, fine lines, and post-breakout marks typically appear around weeks 6–8.
+              </div>
+            </div>
+
+            <div class="border border-white/10 rounded-2xl bg-white/5 overflow-hidden">
+              <button
+                type="button"
+                class="w-full flex items-center justify-between gap-3 px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-glow-400/60"
+                onclick="toggleAccordion(this)"
+                aria-expanded="false"
+                aria-controls="faq-a3"
+              >
+                <span class="text-sm font-medium text-slate-50">Can I use GlowCart™ with my current skincare routine?</span>
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs text-slate-200">
+                  +
+                </span>
+              </button>
+              <div id="faq-a3" class="accordion-content max-h-0 opacity-0 transform -translate-y-1 px-4 pb-3 text-xs text-slate-300" role="region" aria-hidden="true">
+                Absolutely. We recommend using gentle, hydrating products on LED nights and saving stronger actives (like retinol
+                and exfoliating acids) for alternate evenings to keep skin happy and balanced.
+              </div>
+            </div>
+
+            <div class="border border-white/10 rounded-2xl bg-white/5 overflow-hidden">
+              <button
+                type="button"
+                class="w-full flex items-center justify-between gap-3 px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-glow-400/60"
+                onclick="toggleAccordion(this)"
+                aria-expanded="false"
+                aria-controls="faq-a4"
+              >
+                <span class="text-sm font-medium text-slate-50">What’s your return policy?</span>
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs text-slate-200">
+                  +
+                </span>
+              </button>
+              <div id="faq-a4" class="accordion-content max-h-0 opacity-0 transform -translate-y-1 px-4 pb-3 text-xs text-slate-300" role="region" aria-hidden="true">
+                Try GlowCart™ for 30 days. If you don’t love your results, simply reach out to our support team for a full refund
+                once you send your device back—no hidden restocking fees.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="py-10 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-4xl px-4 sm:px-6">
+          <div class="relative overflow-hidden rounded-3xl border border-glow-400/40 bg-gradient-to-r from-glow-500/40 via-fuchsia-500/30 to-sky-400/40 p-5 sm:p-6 shadow-glow">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(15,23,42,0.7),_transparent_55%)]"></div>
+            <div class="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div class="max-w-md">
+                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-950/80">GlowCart™ LED Device</p>
+                <h2 class="mt-1 text-xl sm:text-2xl font-semibold text-slate-950">
+                  Ready to meet your future skin in the mirror?
+                </h2>
+                <p class="mt-2 text-sm text-slate-900/80">
+                  Join thousands who swapped expensive facials for a 10-minute ritual at home. If you don’t love your glow in 30
+                  days, you get your money back.
+                </p>
+              </div>
+              <div class="flex flex-col items-start sm:items-end gap-3">
+                <a
+                  href="#checkout"
+                  class="inline-flex items-center justify-center rounded-full bg-slate-950 px-6 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-slate-900 active:scale-95 transition"
+                >
+                  Buy GlowCart™ – $169
+                </a>
+                <p class="text-[11px] text-slate-900/80">
+                  Free shipping • 30-day guarantee • 2-year warranty
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 bg-slate-950/90">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+        <p>© <span id="year"></span> GlowCart™. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-slate-200 transition-colors">Privacy</a>
+          <a href="#" class="hover:text-slate-200 transition-colors">Terms</a>
+          <a href="#" class="hover:text-slate-200 transition-colors">Support</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Checkout Modal (Portfolio Demo) -->
+  <dialog id="checkout-modal" class="w-[min(720px,calc(100%-2rem))] rounded-3xl border border-white/10 bg-slate-950/95 p-0 text-slate-50 shadow-2xl shadow-black/60 backdrop:bg-transparent">
+    <div class="p-5 sm:p-6">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Secure checkout (demo)</p>
+          <h2 class="mt-1 text-lg sm:text-xl font-semibold tracking-tight">Complete Glow Starter Bundle</h2>
+          <p class="mt-2 text-sm text-slate-300 max-w-xl">
+            Portfolio checkout flow—no real payments. Card fields are intentionally disabled.
+          </p>
+        </div>
+        <form method="dialog">
+          <button
+            type="submit"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 active:scale-95 transition"
+            aria-label="Close checkout"
+          >
+            ✕
+          </button>
+        </form>
+      </div>
+
+      <div class="mt-4 rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="text-sm">
+          <p class="font-semibold">Today only: <span class="text-emerald-300">save $90</span> + free shipping</p>
+          <p class="text-[11px] text-slate-400">30-day guarantee • 2-year warranty • Ships in 24h</p>
+        </div>
+        <div class="text-right">
+          <p class="text-[11px] text-slate-400 line-through">$259</p>
+          <p class="text-2xl font-semibold">$169</p>
+        </div>
+      </div>
+
+      <form id="checkout-form" class="mt-5 grid gap-3 sm:grid-cols-2">
+        <label class="block sm:col-span-2">
+          <span class="text-[11px] font-medium text-slate-300">Full name</span>
+          <input
+            id="checkout-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+            placeholder="Jordan Glow"
+            class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-900/60 px-4 py-2.5 text-sm text-slate-50 placeholder:text-slate-500 focus:ring-2 focus:ring-glow-400/60"
+          />
+        </label>
+
+        <label class="block">
+          <span class="text-[11px] font-medium text-slate-300">Email</span>
+          <input
+            id="checkout-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="you@example.com"
+            class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-900/60 px-4 py-2.5 text-sm text-slate-50 placeholder:text-slate-500 focus:ring-2 focus:ring-glow-400/60"
+          />
+        </label>
+
+        <label class="block">
+          <span class="text-[11px] font-medium text-slate-300">Phone number</span>
+          <input
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            required
+            placeholder="+1 (555) 012-3456"
+            class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-900/60 px-4 py-2.5 text-sm text-slate-50 placeholder:text-slate-500 focus:ring-2 focus:ring-glow-400/60"
+          />
+        </label>
+
+        <label class="block sm:col-span-2">
+          <span class="text-[11px] font-medium text-slate-300">Shipping address</span>
+          <input
+            name="address"
+            type="text"
+            autocomplete="street-address"
+            required
+            placeholder="123 Glow St, Apt 4B"
+            class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-900/60 px-4 py-2.5 text-sm text-slate-50 placeholder:text-slate-500 focus:ring-2 focus:ring-glow-400/60"
+          />
+        </label>
+
+        <div class="sm:col-span-2 mt-1 rounded-2xl border border-white/10 bg-slate-900/40 p-4">
+          <div class="flex items-center justify-between gap-3 mb-3">
+            <p class="text-sm font-semibold">Payment details</p>
+            <span class="text-[10px] uppercase tracking-[0.2em] text-slate-400">Demo only</span>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-2">
+            <label class="block sm:col-span-2">
+              <span class="text-[11px] font-medium text-slate-300">Card number</span>
+              <input
+                type="text"
+                inputmode="numeric"
+                placeholder="1234 5678 9012 3456"
+                disabled
+                class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-950/40 px-4 py-2.5 text-sm text-slate-400 placeholder:text-slate-600 cursor-not-allowed"
+              />
+            </label>
+            <label class="block">
+              <span class="text-[11px] font-medium text-slate-300">Expiry</span>
+              <input
+                type="text"
+                placeholder="MM/YY"
+                disabled
+                class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-950/40 px-4 py-2.5 text-sm text-slate-400 placeholder:text-slate-600 cursor-not-allowed"
+              />
+            </label>
+            <label class="block">
+              <span class="text-[11px] font-medium text-slate-300">CVC</span>
+              <input
+                type="text"
+                placeholder="123"
+                disabled
+                class="mt-1 w-full rounded-2xl border border-white/10 bg-slate-950/40 px-4 py-2.5 text-sm text-slate-400 placeholder:text-slate-600 cursor-not-allowed"
+              />
+            </label>
+          </div>
+
+          <p class="mt-3 text-[11px] text-slate-400">
+            Card fields are disabled in this portfolio demo. Click “Place order” to see the confirmation state.
+          </p>
+        </div>
+
+        <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
+          <button
+            type="submit"
+            class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-glow-500 via-fuchsia-500 to-sky-400 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-glow hover:brightness-110 active:scale-95 transition"
+          >
+            Place order – $169
+          </button>
+          <p class="text-[11px] text-slate-400">
+            By placing your demo order you agree to our
+            <a class="underline underline-offset-2 hover:text-slate-200 transition-colors" href="#">Terms</a>.
+          </p>
+        </div>
+
+        <div id="checkout-status" class="sm:col-span-2 text-[11px] text-slate-300" aria-live="polite"></div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Global loading popup for checkout -->
+  <dialog
+    id="checkout-loading"
+    class="w-[min(360px,calc(100%-4rem))] rounded-3xl border border-white/10 bg-slate-950/95 p-5 text-slate-50 shadow-2xl shadow-black/60 text-center"
+  >
+    <div class="flex flex-col items-center gap-3">
+      <div class="relative h-10 w-10">
+        <div class="absolute inset-0 rounded-full border-2 border-slate-700"></div>
+        <div
+          class="absolute inset-0 rounded-full border-2 border-t-transparent border-l-transparent border-r-glow-400 border-b-sky-400 animate-spin"
+        ></div>
+      </div>
+      <div class="space-y-1">
+        <p class="text-sm font-medium">Processing your demo order…</p>
+        <p class="text-[11px] text-slate-400">This usually takes just a few seconds.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Global success popup for checkout -->
+  <dialog
+    id="checkout-success"
+    class="w-[min(380px,calc(100%-4rem))] rounded-3xl border border-emerald-500/60 bg-slate-950/95 p-5 text-slate-50 shadow-2xl shadow-emerald-500/40"
+  >
+    <div class="flex items-start gap-3">
+      <div class="flex h-9 w-9 items-center justify-center rounded-full bg-emerald-500 text-slate-950 shadow-md">
+        <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4" aria-hidden="true">
+          <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5" class="text-emerald-900/40"></circle>
+          <path d="M6 10.5 8.5 13 14 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+      <div class="space-y-1 flex-1">
+        <p class="text-sm font-semibold">Success! Demo order placed.</p>
+        <p class="text-[11px] text-emerald-100/90">
+          No real payment was processed. In a live store, you’d see an order confirmation email and tracking details here.
+        </p>
+      </div>
+    </div>
+    <form method="dialog" class="mt-4 flex justify-end">
+      <button
+        type="submit"
+        class="inline-flex items-center justify-center rounded-full border border-emerald-400/60 bg-emerald-500/10 px-3.5 py-1.5 text-[11px] font-semibold text-emerald-200 hover:bg-emerald-500/20 active:scale-95 transition"
+      >
+        Close
+      </button>
+    </form>
+  </dialog>
+
+  <!-- Minimal JS: FAQ accordion + year -->
+  <script>
+    function toggleAccordion(button) {
+      const container = button.parentElement;
+      const content = container.querySelector('.accordion-content');
+      const icon = button.querySelector('span:last-child');
+
+      const isOpen = button.getAttribute('aria-expanded') === 'true';
+
+      // close all
+      document.querySelectorAll('#faq button[aria-expanded="true"]').forEach((b) => {
+        b.setAttribute('aria-expanded', 'false');
+        const c = b.parentElement.querySelector('.accordion-content');
+        c.style.maxHeight = '0';
+        c.style.opacity = '0';
+        c.style.transform = 'translateY(-4px)';
+        c.setAttribute('aria-hidden', 'true');
+        b.querySelector('span:last-child').textContent = '+';
+      });
+
+      if (!isOpen) {
+        button.setAttribute('aria-expanded', 'true');
+        content.style.maxHeight = content.scrollHeight + 'px';
+        content.style.opacity = '1';
+        content.style.transform = 'translateY(0)';
+        content.setAttribute('aria-hidden', 'false');
+        icon.textContent = '–';
+      }
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Checkout modal (open from any #checkout CTA)
+    const checkoutModal = document.getElementById('checkout-modal');
+    const checkoutName = document.getElementById('checkout-name');
+    const checkoutForm = document.getElementById('checkout-form');
+    const checkoutStatus = document.getElementById('checkout-status');
+    const checkoutLoading = document.getElementById('checkout-loading');
+    const checkoutSuccess = document.getElementById('checkout-success');
+
+    function openCheckoutModal() {
+      if (!checkoutModal) return;
+      if (typeof checkoutModal.showModal === 'function') {
+        checkoutModal.showModal();
+      } else {
+        // Fallback: if <dialog> unsupported, scroll to pricing as a safe destination.
+        const pricing = document.getElementById('pricing');
+        if (pricing) pricing.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      if (checkoutStatus) checkoutStatus.textContent = '';
+      setTimeout(() => checkoutName && checkoutName.focus(), 0);
+    }
+
+    // Intercept anchor clicks to #checkout and open modal instead of scrolling
+    document.querySelectorAll('a[href="#checkout"]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        history.replaceState(null, '', '#checkout');
+        openCheckoutModal();
+      });
+    });
+
+    // Also open modal if user hits #checkout directly (refresh/share)
+    function maybeOpenCheckoutFromHash() {
+      if (location.hash === '#checkout') openCheckoutModal();
+    }
+    window.addEventListener('hashchange', maybeOpenCheckoutFromHash);
+    maybeOpenCheckoutFromHash();
+
+    // Demo submit handler
+    if (checkoutForm && checkoutStatus) {
+      checkoutForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        // Show global loading popup for ~5 seconds
+        if (checkoutLoading && typeof checkoutLoading.showModal === 'function') {
+          checkoutLoading.showModal();
+        }
+
+        setTimeout(() => {
+          if (checkoutLoading && checkoutLoading.open) {
+            checkoutLoading.close();
+          }
+
+          // Small inline confirmation text inside the modal
+          checkoutStatus.textContent = 'Demo order placed successfully. No real payment was processed.';
+
+          // Separate elevated success popup
+          if (checkoutSuccess && typeof checkoutSuccess.showModal === 'function') {
+            checkoutSuccess.showModal();
+            // Auto-close after a few seconds to keep flow smooth
+            setTimeout(() => {
+              if (checkoutSuccess.open) checkoutSuccess.close();
+            }, 4500);
+          }
+        }, 5000);
+      });
+    }
+  </script>
+</body>
+</html>
+
+
