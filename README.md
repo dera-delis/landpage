@@ -46,5 +46,5 @@ Built as a high-end e-commerce style demo with Tailwind CSS, smooth UI interacti
 
 ### 1. Clone the repository
 
-git clone https://github.com/yourusername/glowcart-landing.git
+git clone [(https://github.com/dera-delis/landpage.git)]
 cd glowcart-landing
